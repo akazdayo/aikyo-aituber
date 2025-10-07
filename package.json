@@ -3,12 +3,12 @@
   "version": "0.0.1",
   "type": "module",
   "description": "",
-  "main": "companion/index.ts",
+  "main": "src/index.ts",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
     "check:fix": "biome check --write",
     "check": "biome check",
-    "start": "tsx ./companion/index.ts",
+    "start": "tsx ./src/index.ts",
     "start:debug": "DEBUG=libp2p:* pnpm run start"
   },
   "keywords": [],
